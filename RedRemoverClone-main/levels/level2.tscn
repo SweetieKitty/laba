@@ -1,0 +1,72 @@
+[gd_scene load_steps=3 format=3 uid="uid://be8ixgol7i0dt"]
+
+[ext_resource type="PackedScene" uid="uid://b1tf78krin8me" path="res://Block.tscn" id="1_p1d34"]
+[ext_resource type="PackedScene" uid="uid://dfcdnlonauemn" path="res://Shelf.tscn" id="2_qyb5k"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Block3" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(511, 290)
+
+[node name="Block7" parent="." instance=ExtResource("1_p1d34")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(676, 84)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block8" parent="." instance=ExtResource("1_p1d34")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(530, 65)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block6" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(438, 288)
+
+[node name="Block17" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(678, 154)
+
+[node name="Block18" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(732, 293)
+gravity_scale = 1.0
+
+[node name="Block19" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(678, 226)
+gravity_scale = 1.0
+
+[node name="Block20" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(627, 300)
+gravity_scale = 1.0
+
+[node name="Block22" parent="." instance=ExtResource("1_p1d34")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(281, 106)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block23" parent="." instance=ExtResource("1_p1d34")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(281, 31)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block24" parent="." instance=ExtResource("1_p1d34")]
+position = Vector2(372, 153)
+
+[node name="Shelf4" parent="." instance=ExtResource("2_qyb5k")]
+position = Vector2(475, 357)
+scale = Vector2(0.360001, 1)
+
+[node name="Shelf6" parent="." instance=ExtResource("2_qyb5k")]
+position = Vector2(338, 317)
+rotation = 0.523599
+scale = Vector2(0.360001, 1)
+
+[node name="Shelf7" parent="." instance=ExtResource("2_qyb5k")]
+position = Vector2(249, 215)
+rotation = 1.309
+scale = Vector2(0.360001, 1)
+
+[node name="Shelf5" parent="." instance=ExtResource("2_qyb5k")]
+position = Vector2(692, 353)
+scale = Vector2(0.360001, 1)

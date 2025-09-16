@@ -1,0 +1,93 @@
+[gd_scene load_steps=3 format=3 uid="uid://thvqvyap3tpi"]
+
+[ext_resource type="PackedScene" uid="uid://b1tf78krin8me" path="res://Block.tscn" id="1_cqjvr"]
+[ext_resource type="PackedScene" uid="uid://dfcdnlonauemn" path="res://Shelf.tscn" id="2_3cb6x"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Block3" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(619, 438)
+
+[node name="Block4" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(551, 437)
+gravity_scale = 1.0
+
+[node name="Block5" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(547, 370)
+gravity_scale = 1.0
+
+[node name="Block8" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(618, 370)
+gravity_scale = 1.0
+
+[node name="Block9" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(685, 372)
+gravity_scale = 1.0
+
+[node name="Block16" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(683, 304)
+gravity_scale = 1.0
+
+[node name="Block18" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(613, 302)
+gravity_scale = 1.0
+
+[node name="Block7" parent="." instance=ExtResource("1_cqjvr")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(671, 208)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block19" parent="." instance=ExtResource("1_cqjvr")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(597, 206)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block6" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(686, 439)
+
+[node name="Block10" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(390, 367)
+scale = Vector2(0.959024, 1.02258)
+
+[node name="Block12" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(326, 292)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block13" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(396, 288)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block14" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(458, 367)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block15" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(464, 437)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block11" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(324, 367)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block17" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(394, 440)
+
+[node name="Block21" parent="." instance=ExtResource("1_cqjvr")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(362, 193)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block24" parent="." instance=ExtResource("1_cqjvr")]
+position = Vector2(326, 439)
+
+[node name="Shelf" parent="." instance=ExtResource("2_3cb6x")]
+position = Vector2(509, 501)
+scale = Vector2(0.962981, 2.72544)
